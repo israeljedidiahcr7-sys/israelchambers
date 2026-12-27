@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette: deep navy + muted brass. Sober, institutional, appropriate to the
+     Rules of Professional Conduct for Legal Practitioners 2023. */
+  --color-navy-950: #0e1a2b;
+  --color-navy-900: #16233a;
+  --color-navy-800: #1d3050;
+  --color-navy-700: #2a4468;
+  --color-navy-600: #3a5a80;
+  --color-navy-100: #e6ecf4;
+  --color-navy-50: #f3f6fa;
+
+  --color-brass-600: #9a7b34;
+  --color-brass-500: #b08d3c;
+  --color-brass-400: #c8a75e;
+  --color-brass-100: #f4ecdb;
+
+  --color-ink-900: #1a1d21;
+  --color-ink-700: #3d454e;
+  --color-ink-500: #5f6b76;
+  --color-line: #d5dce5;
+  --color-paper: #ffffff;
+
+  --font-serif: var(--font-lora), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(14 26 43 / 0.05), 0 8px 24px -12px rgb(14 26 43 / 0.18);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--color-brass-100);
+  color: var(--color-navy-900);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brass-500);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
